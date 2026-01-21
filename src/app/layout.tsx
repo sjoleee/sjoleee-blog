@@ -41,11 +41,7 @@ const RootLayout = ({
   return (
     <html
       lang="ko"
-      className={cn(
-        pretendard.variable,
-        tossface.variable,
-        "bg-backgroundHeavy transition-colors duration-300",
-      )}
+      className={cn(pretendard.variable, tossface.variable, "bg-backgroundHeavy transition-colors")}
       data-theme="light"
     >
       <FramerLazyMotion>
