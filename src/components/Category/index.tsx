@@ -34,7 +34,7 @@ const Category = ({ onCategoryItemClick }: CategoryProps) => {
             type="button"
             onClick={handleCategoryClick()}
             className={cn(
-              "flex items-center gap-2 text-textColor text-sm transition-all w-full text-left py-2 px-4 rounded-lg desktop:border-none hover:bg-textColor/5",
+              "flex items-center gap-2 text-textColor text-sm hover:transition-all w-full text-left py-2 px-4 rounded-lg desktop:border-none hover:bg-textColor/5",
             )}
           >
             {!!CATEGORY_ICONS["All"] && <span>{CATEGORY_ICONS["All"]}</span>}
@@ -44,7 +44,7 @@ const Category = ({ onCategoryItemClick }: CategoryProps) => {
           <Link
             href="/"
             className={cn(
-              "flex items-center gap-2 text-textColor text-sm transition-all w-full text-left py-2 px-4 rounded-lg desktop:border-none hover:bg-textColor/5",
+              "flex items-center gap-2 text-textColor text-sm hover:transition-all w-full text-left py-2 px-4 rounded-lg desktop:border-none hover:bg-textColor/5",
             )}
           >
             {!!CATEGORY_ICONS["All"] && <span>{CATEGORY_ICONS["All"]}</span>}
@@ -59,7 +59,7 @@ const Category = ({ onCategoryItemClick }: CategoryProps) => {
               type="button"
               onClick={handleCategoryClick(category)}
               className={cn(
-                "flex items-center gap-2 text-textColor text-sm transition-all w-full text-left py-2 px-4 rounded-lg desktop:border-none tablet:hover:bg-textColor/5",
+                "flex items-center gap-2 text-textColor text-sm hover:transition-all w-full text-left py-2 px-4 rounded-lg desktop:border-none tablet:hover:bg-textColor/5",
                 {
                   "bg-textColor/5": params.category === category,
                 },
@@ -72,7 +72,7 @@ const Category = ({ onCategoryItemClick }: CategoryProps) => {
             <Link
               href={`/${category}`}
               className={cn(
-                "flex items-center gap-2 text-textColor text-sm transition-all w-full text-left py-2 px-4 rounded-lg desktop:border-none tablet:hover:bg-textColor/5",
+                "flex items-center gap-2 text-textColor text-sm hover:transition-all w-full text-left py-2 px-4 rounded-lg desktop:border-none tablet:hover:bg-textColor/5",
                 {
                   "bg-textColor/5": params.category === category,
                 },

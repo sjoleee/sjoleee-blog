@@ -59,7 +59,7 @@ const Card = ({
           <div className="flex flex-col gap-1">
             <span
               className={cn(
-                "group-hover:text-primary text-textColor font-semibold text-base whitespace-pre-wrap break-keep transition-colors",
+                "group-hover:text-primary text-textColor font-semibold text-base whitespace-pre-wrap break-keep group-hover:transition-colors",
               )}
             >
               {title}

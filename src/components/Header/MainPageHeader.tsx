@@ -71,7 +71,7 @@ const MainPageHeader = ({ className }: MainPageHeaderProps) => {
                 href={USER_INFORMATIONS["github"]}
                 target="_blank"
                 rel="noreferrer"
-                className="flex text-xs hover:text-primary transition-colors gap-1 items-center"
+                className="flex text-xs hover:text-primary hover:transition-colors gap-1 items-center"
                 aria-label={`go to ${USER_INFORMATIONS.userName}'s github`}
               >
                 <Github />
@@ -84,7 +84,7 @@ const MainPageHeader = ({ className }: MainPageHeaderProps) => {
                 href={USER_INFORMATIONS["resume"]}
                 target="_blank"
                 rel="noreferrer"
-                className="flex text-xs hover:text-primary transition-colors gap-1 items-center"
+                className="flex text-xs hover:text-primary hover:transition-colors gap-1 items-center"
                 aria-label={`go to ${USER_INFORMATIONS.userName}'s resume`}
               >
                 <Page />

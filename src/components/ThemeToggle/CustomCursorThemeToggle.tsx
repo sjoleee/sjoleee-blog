@@ -104,8 +104,6 @@ const CustomCursorThemeToggle = ({
               width={480}
               height={240}
               className="absolute w-full h-full top-0 left-0 object-cover transition-all rounded-lg"
-              placeholder="blur"
-              blurDataURL="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII="
             />
           )}
           {theme === "dark" && (
@@ -115,8 +113,6 @@ const CustomCursorThemeToggle = ({
               width={480}
               height={240}
               className="absolute w-full h-full top-0 left-0 object-cover transition-all rounded-lg"
-              placeholder="blur"
-              blurDataURL="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII="
             />
           )}
         </>
